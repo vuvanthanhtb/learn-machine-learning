@@ -14,7 +14,8 @@ WORKDIR /app
 ENV NEXT_TELEMETRY_DISABLED=1
 COPY --from=deps /app/node_modules ./node_modules
 COPY . .
-RUN npm run build
+# public/ rỗng nên git không lưu → tạo sẵn để bước runner copy được
+RUN mkdir -p public content && npm run build
 
 # ---------- runtime ----------
 FROM node:24-alpine AS runner
