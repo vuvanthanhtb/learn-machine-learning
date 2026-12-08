@@ -23,6 +23,10 @@ $$
 (I * K)[i, j] = \sum_{a=0}^{k-1}\sum_{b=0}^{k-1} I[i + a,\, j + b]\; K[a, b]
 $$
 
+```explainer
+convolution
+```
+
 ```demo
 convolution
 ```

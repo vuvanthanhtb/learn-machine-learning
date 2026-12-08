@@ -9,7 +9,9 @@ import remarkMath from "remark-math";
 import rehypeKatex from "rehype-katex";
 import rehypeHighlight from "rehype-highlight";
 import type { Element, ElementContent } from "hast";
+import CopyButton from "./CopyButton";
 import Demo from "./Demo";
+import Explainer from "./Explainer";
 import Quiz, { type QuizQuestion } from "./Quiz";
 import { slugify } from "@/lib/slug";
 
@@ -34,6 +36,9 @@ const components: Components = {
     if (code && cls.includes("language-demo")) {
       return <Demo name={hastText(code).trim()} />;
     }
+    if (code && cls.includes("language-explainer")) {
+      return <Explainer name={hastText(code).trim()} />;
+    }
     if (code && cls.includes("language-quiz")) {
       let questions: QuizQuestion[] = [];
       try {
@@ -44,13 +49,17 @@ const components: Components = {
       return <Quiz questions={questions} />;
     }
     const lang = cls.find((c) => c.startsWith("language-"))?.replace("language-", "");
+    const text = code ? hastText(code).replace(/\n$/, "") : "";
     return (
-      <div className="group relative">
-        {lang && (
-          <span className="pointer-events-none absolute top-2 right-3 z-10 font-mono text-[11px] tracking-wider text-slate-400 uppercase">
-            {lang}
-          </span>
-        )}
+      <div className="code-block group relative">
+        <div className="absolute top-2 right-2 z-10 flex items-center gap-2">
+          {lang && <span className="pointer-events-none font-mono text-[11px] tracking-wider text-slate-400 uppercase">{lang}</span>}
+          {text && (
+            <span className="transition sm:opacity-0 sm:group-focus-within:opacity-100 sm:group-hover:opacity-100">
+              <CopyButton text={text} />
+            </span>
+          )}
+        </div>
         <pre {...rest}>{children}</pre>
       </div>
     );
@@ -87,7 +96,7 @@ export default function Markdown({ source }: { source: string }) {
     <div className="lesson">
       <ReactMarkdown
         remarkPlugins={[remarkGfm, remarkMath]}
-        rehypePlugins={[[rehypeKatex, { strict: false }], [rehypeHighlight, { plainText: ["demo", "quiz", "text", "txt"] }]]}
+        rehypePlugins={[[rehypeKatex, { strict: false }], [rehypeHighlight, { plainText: ["demo", "explainer", "quiz", "text", "txt"] }]]}
         components={components}
       >
         {source}

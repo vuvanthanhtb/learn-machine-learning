@@ -29,7 +29,7 @@ brighter = np.clip(img.astype(np.int16) + 50, 0, 255).astype(np.uint8)
 Ba công thức gộp 3 kênh thành 1 giá trị:
 
 $$
-\text{Lightness} = \frac{\max(R,G,B) + \min(R,G,B)}{2}, \qquad
+\text{Lightness} = \frac{\max(R,G,B) + \min(R,G,B)}{2} \qquad
 \text{Average} = \frac{R + G + B}{3}
 $$
 

@@ -104,7 +104,7 @@ Huấn luyện các mô hình yếu **tuần tự**, mỗi mô hình sau tập t
 - **Gradient Boosting:** mỗi cây mới học **phần dư (residual)** — chính là gradient âm của hàm mất mát:
 
 $$
-F_m(\mathbf{x}) = F_{m-1}(\mathbf{x}) + \eta\, h_m(\mathbf{x}), \qquad h_m \approx -\frac{\partial L}{\partial F_{m-1}}
+F_m(\mathbf{x}) = F_{m-1}(\mathbf{x}) + \eta\, h_m(\mathbf{x}) \qquad h_m \approx -\frac{\partial L}{\partial F_{m-1}}
 $$
 
 Các thư viện **XGBoost, LightGBM, CatBoost** là lựa chọn hàng đầu cho **dữ liệu dạng bảng** (thường thắng cả Deep Learning trên Kaggle).

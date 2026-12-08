@@ -40,7 +40,7 @@ Các vùng đề xuất có kích thước khác nhau, nhưng lớp fully connec
 Thay vì dự đoán tọa độ tuyệt đối, mô hình dự đoán **độ lệch** của box thật $g$ so với một box đề xuất (anchor) $p$:
 
 $$
-t_x = \frac{g_x - p_x}{p_w}, \quad t_y = \frac{g_y - p_y}{p_h}, \quad t_w = \log\frac{g_w}{p_w}, \quad t_h = \log\frac{g_h}{p_h}
+t_x = \frac{g_x - p_x}{p_w} \quad t_y = \frac{g_y - p_y}{p_h} \quad t_w = \log\frac{g_w}{p_w} \quad t_h = \log\frac{g_h}{p_h}
 $$
 
 Mô hình học $\hat t$, rồi suy ra box dự đoán $\hat g$. Chuẩn hóa theo kích thước anchor giúp mô hình học được trên cả vật thể lớn lẫn nhỏ.

@@ -43,8 +43,8 @@ Với bài toán nhiều lớp, `classification_report` còn in thêm **macro av
 ## Regression metrics
 
 $$
-\text{MAE} = \frac{1}{n}\sum|y_i - \hat y_i|, \quad
-\text{MSE} = \frac{1}{n}\sum(y_i - \hat y_i)^2, \quad
+\text{MAE} = \frac{1}{n}\sum|y_i - \hat y_i| \quad
+\text{MSE} = \frac{1}{n}\sum(y_i - \hat y_i)^2 \quad
 R^2 = 1 - \frac{\sum (y_i - \hat y_i)^2}{\sum (y_i - \bar y)^2}
 $$
 

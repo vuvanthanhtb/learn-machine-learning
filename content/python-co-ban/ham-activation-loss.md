@@ -44,7 +44,7 @@ Với bài toán phân loại nhị phân, ta đếm 4 loại kết quả:
 | **Thực tế Negative** | FP (False Positive) | TN (True Negative) |
 
 $$
-\text{Precision} = \frac{TP}{TP + FP}, \qquad \text{Recall} = \frac{TP}{TP + FN}, \qquad F_1 = 2 \cdot \frac{\text{Precision} \cdot \text{Recall}}{\text{Precision} + \text{Recall}}
+\text{Precision} = \frac{TP}{TP + FP} \qquad \text{Recall} = \frac{TP}{TP + FN} \qquad F_1 = 2 \cdot \frac{\text{Precision} \cdot \text{Recall}}{\text{Precision} + \text{Recall}}
 $$
 
 - **Precision** — trong những mẫu mô hình *nói là* positive, bao nhiêu phần trăm đúng?
@@ -86,7 +86,7 @@ Trong mạng nơ-ron, mỗi nơ-ron tính tổng có trọng số $z = w \cdot x
 ### Sigmoid
 
 $$
-\sigma(x) = \frac{1}{1 + e^{-x}}, \qquad \sigma'(x) = \sigma(x)\,(1 - \sigma(x))
+\sigma(x) = \frac{1}{1 + e^{-x}} \qquad \sigma'(x) = \sigma(x)\,(1 - \sigma(x))
 $$
 
 - **Ưu điểm:** đầu ra trong khoảng $(0, 1)$ → diễn giải như xác suất; dùng cho phân loại nhị phân.

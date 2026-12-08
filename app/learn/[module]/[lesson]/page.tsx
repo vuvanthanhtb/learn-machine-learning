@@ -143,8 +143,8 @@ export default async function LessonPage({ params }: { params: Promise<Params> }
           {l.level.extension && (
             <p className="mt-4 rounded-xl border border-dashed border-rose-300 bg-rose-50/60 px-4 py-2 text-sm text-rose-700 dark:border-rose-900 dark:bg-rose-950/20 dark:text-rose-300">
               <T
-                vi="Bài thuộc phần mở rộng: nội dung bổ sung ngoài bộ tài liệu AIO2025 (Module 1–3) để hoàn thiện lộ trình Machine Learning."
-                en="Extension lesson: supplementary content beyond the AIO2025 materials (Modules 1–3) to round out the Machine Learning path."
+                vi="Bài thuộc phần mở rộng: nội dung chuyên sâu để hoàn thiện lộ trình Machine Learning."
+                en="Extension lesson: advanced content to round out the Machine Learning path."
               />
             </p>
           )}

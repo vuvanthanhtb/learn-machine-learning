@@ -15,7 +15,7 @@ objectives:
 Với các kết quả đồng khả năng:
 
 $$
-P(A) = \frac{|A|}{|\Omega|} \in [0, 1], \qquad P(\Omega) = 1, \qquad P(\bar A) = 1 - P(A)
+P(A) = \frac{|A|}{|\Omega|} \in [0, 1] \qquad P(\Omega) = 1 \qquad P(\bar A) = 1 - P(A)
 $$
 
 ## Hợp, giao và xác suất có điều kiện
@@ -69,7 +69,7 @@ print(sens * p_d / p_pos)     # 0.1666...
 **Biến ngẫu nhiên** $X$ gán một số cho mỗi kết quả. Kỳ vọng và phương sai:
 
 $$
-E[X] = \sum_x x\,P(X = x), \qquad \text{Var}(X) = E[(X - E[X])^2]
+E[X] = \sum_x x\,P(X = x) \qquad \text{Var}(X) = E[(X - E[X])^2]
 $$
 
 | Phân phối | Mô tả | Xác suất / mật độ | $E[X]$ |

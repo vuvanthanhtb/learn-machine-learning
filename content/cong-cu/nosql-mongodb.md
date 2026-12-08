@@ -112,7 +112,7 @@ db.students.find({ age: 20 }).explain("executionStats")
 from pymongo import MongoClient
 
 client = MongoClient("mongodb://localhost:27017")
-db = client["aio"]
+db = client["learn_ml"]
 db.students.insert_one({"name": "An", "age": 20})
 for doc in db.students.find({"age": {"$gte": 18}}).limit(3):
     print(doc["name"])

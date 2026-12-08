@@ -25,6 +25,10 @@ Thuật toán Lloyd lặp hai bước:
 
 Lặp đến khi các tâm không đổi. Mỗi bước đều làm $J$ không tăng → chắc chắn hội tụ (nhưng có thể về **cực tiểu địa phương**).
 
+```explainer
+kmeans
+```
+
 ```demo
 kmeans
 ```

@@ -11,7 +11,7 @@ import T from "./T";
 const nav = [
   { href: "/learn", vi: "Lộ trình", en: "Roadmap" },
   { href: "/playground", vi: "Playground", en: "Playground" },
-  { href: "/resources", vi: "Tài liệu gốc", en: "Sources" },
+  { href: "/videos", vi: "Video", en: "Videos" },
 ];
 
 export default function Header() {

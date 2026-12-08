@@ -20,7 +20,7 @@ Một **nơ-ron** tính $a = f(\mathbf{w}^\top \mathbf{x} + b)$ — đúng là l
 **Multi-Layer Perceptron (MLP)** xếp chồng các lớp nơ-ron với **hàm kích hoạt phi tuyến** (ReLU, tanh — M01). Định lý xấp xỉ phổ quát: MLP một lớp ẩn đủ rộng xấp xỉ được mọi hàm liên tục.
 
 $$
-\mathbf{h} = f(W_1 \mathbf{x} + \mathbf{b}_1), \qquad \hat{y} = \sigma(W_2 \mathbf{h} + b_2)
+\mathbf{h} = f(W_1 \mathbf{x} + \mathbf{b}_1) \qquad \hat{y} = \sigma(W_2 \mathbf{h} + b_2)
 $$
 
 ```demo
@@ -38,11 +38,11 @@ $$
 Với BCE + sigmoid ở đầu ra, tanh ở lớp ẩn ($z_2 = W_2\mathbf{h} + b_2$, $z_1 = W_1\mathbf{x} + b_1$):
 
 $$
-\delta_2 = \hat y - y, \qquad \frac{\partial L}{\partial W_2} = \delta_2\, \mathbf{h}^\top
+\delta_2 = \hat y - y \qquad \frac{\partial L}{\partial W_2} = \delta_2\, \mathbf{h}^\top
 $$
 
 $$
-\boldsymbol\delta_1 = (W_2^\top \delta_2) \odot (1 - \mathbf{h}^2), \qquad \frac{\partial L}{\partial W_1} = \boldsymbol\delta_1\, \mathbf{x}^\top
+\boldsymbol\delta_1 = (W_2^\top \delta_2) \odot (1 - \mathbf{h}^2) \qquad \frac{\partial L}{\partial W_1} = \boldsymbol\delta_1\, \mathbf{x}^\top
 $$
 
 $(1 - \mathbf{h}^2)$ là đạo hàm của tanh. Nếu đạo hàm hàm kích hoạt quá nhỏ (sigmoid ở vùng bão hòa), tích qua nhiều lớp tiến về 0 → **vanishing gradient** — lý do ReLU thống trị lớp ẩn.

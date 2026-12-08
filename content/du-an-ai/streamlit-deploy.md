@@ -30,7 +30,7 @@ streamlit run app.py
 import streamlit as st
 
 st.title("Ứng dụng AI đầu tiên")
-st.write("Xin chào **AIO2025**!")
+st.write("Xin chào **Machine Learning**!")
 
 name = st.text_input("Tên của bạn")
 age = st.slider("Tuổi", 0, 100, 25)

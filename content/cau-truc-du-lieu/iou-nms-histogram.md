@@ -66,6 +66,10 @@ def nms(boxes, scores, iou_threshold=0.5):
     return keep
 ```
 
+```explainer
+nms
+```
+
 ```demo
 iou-nms
 ```

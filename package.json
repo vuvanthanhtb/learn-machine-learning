@@ -4,7 +4,7 @@
   "license": "MIT",
   "version": "1.0.0",
   "private": true,
-  "description": "Learn Machine Learning — a bilingual (Vietnamese / English) Machine Learning course from fundamentals to advanced, built from AIO2025 materials",
+  "description": "Learn Machine Learning — a bilingual (Vietnamese / English) Machine Learning course from fundamentals to advanced",
   "scripts": {
     "dev": "node node_modules/next/dist/bin/next dev",
     "build": "node node_modules/next/dist/bin/next build",

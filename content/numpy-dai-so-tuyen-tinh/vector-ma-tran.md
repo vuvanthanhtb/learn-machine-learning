@@ -30,7 +30,7 @@ $$
 ## Phép toán trên vector
 
 $$
-\mathbf{u} \pm \mathbf{v} = [u_1 \pm v_1, \dots, u_n \pm v_n], \qquad
+\mathbf{u} \pm \mathbf{v} = [u_1 \pm v_1, \dots, u_n \pm v_n] \qquad
 \mathbf{u} \odot \mathbf{v} = [u_1 v_1, \dots, u_n v_n] \;(\text{Hadamard})
 $$
 
@@ -96,8 +96,8 @@ Mỗi lớp `nn.Linear` trong mạng nơ-ron chính là một phép nhân ma tr�
 Ma trận đơn vị $I$: $AI = IA = A$. Ma trận nghịch đảo $A^{-1}$ của ma trận vuông $A$ thỏa $AA^{-1} = I$, tồn tại khi $\det(A) \ne 0$. Với ma trận $2\times 2$:
 
 $$
-A = \begin{bmatrix} a & b \\ c & d \end{bmatrix}, \quad
-\det(A) = ad - bc, \quad
+A = \begin{bmatrix} a & b \\ c & d \end{bmatrix} \quad
+\det(A) = ad - bc \quad
 A^{-1} = \frac{1}{\det A}\begin{bmatrix} d & -b \\ -c & a \end{bmatrix}
 $$
 

@@ -41,9 +41,13 @@ $$
 với $\eta$ là **learning rate**. Với hồi quy tuyến tính một biến $\hat y = wx + b$:
 
 $$
-\frac{\partial L}{\partial w} = \frac{2}{n}\sum_i (\hat y_i - y_i)\,x_i, \qquad
+\frac{\partial L}{\partial w} = \frac{2}{n}\sum_i (\hat y_i - y_i)\,x_i \qquad
 \frac{\partial L}{\partial b} = \frac{2}{n}\sum_i (\hat y_i - y_i)
 $$
+
+```explainer
+gradient-descent
+```
 
 ```demo
 gradient-descent

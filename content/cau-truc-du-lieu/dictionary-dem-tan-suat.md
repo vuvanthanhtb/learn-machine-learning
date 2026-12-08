@@ -15,7 +15,7 @@ student = {"name": "An", "age": 20}
 print(student["name"])              # An
 print(student.get("email", "N/A"))  # N/A (không lỗi KeyError)
 student["age"] = 21                 # cập nhật
-student["email"] = "an@aio.vn"      # thêm mới
+student["email"] = "an@example.com"      # thêm mới
 del student["email"]                # xóa
 print("name" in student)            # True — kiểm tra key
 

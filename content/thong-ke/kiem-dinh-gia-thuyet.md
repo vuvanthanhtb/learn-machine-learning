@@ -80,7 +80,7 @@ Thay vì so với giá trị tới hạn, ta có thể tính **p-value** — xá
 Thực tế ta hiếm khi biết $\sigma$ của tổng thể, nên thay bằng **độ lệch chuẩn mẫu hiệu chỉnh** $S$ (chia cho $n - 1$, xem bài Thống kê mô tả):
 
 $$
-T = \frac{\bar X - \mu_0}{S / \sqrt{n}} \sim t(n-1), \qquad S^2 = \frac{1}{n-1}\sum_{i=1}^{n}(X_i - \bar X)^2
+T = \frac{\bar X - \mu_0}{S / \sqrt{n}} \sim t(n-1) \qquad S^2 = \frac{1}{n-1}\sum_{i=1}^{n}(X_i - \bar X)^2
 $$
 
 Giá trị tới hạn tra bảng **Student** với $n - 1$ bậc tự do: $z_\alpha \to t_\alpha^{(n-1)}$. Phân phối $t$ có đuôi dày hơn chuẩn, và tiến về $N(0, 1)$ khi $n$ lớn.

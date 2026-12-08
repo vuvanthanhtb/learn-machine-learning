@@ -15,7 +15,7 @@ export const metadata: Metadata = {
     template: "%s · Learn Machine Learning",
   },
   description:
-    "Learn Machine Learning: khóa học Machine Learning song ngữ Việt – Anh. Python, cấu trúc dữ liệu, NumPy, xác suất – thống kê, Naive Bayes, Vector Database, RAG, Deep Learning. A bilingual ML course built from AIO2025 materials.",
+    "Learn Machine Learning: khóa học Machine Learning song ngữ Việt – Anh. Python, cấu trúc dữ liệu, NumPy, xác suất – thống kê, Naive Bayes, Vector Database, RAG, Deep Learning. A bilingual Machine Learning course.",
 };
 
 const bootScript = `try{var t=localStorage.getItem('theme');if(t==='dark'||(!t&&matchMedia('(prefers-color-scheme: dark)').matches))document.documentElement.classList.add('dark');var l=localStorage.getItem('lang');if(l==='en'){document.documentElement.dataset.lang='en';document.documentElement.lang='en'}}catch(e){}`;
@@ -31,8 +31,8 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         {children}
         <footer className="mt-24 border-t border-slate-200 py-10 text-center text-sm text-slate-500 dark:border-slate-800">
           <T
-            vi="Learn Machine Learning · Biên soạn từ bộ tài liệu AIO2025 · Xây dựng với Next.js"
-            en="Learn Machine Learning · Compiled from the AIO2025 materials · Built with Next.js"
+            vi="Learn Machine Learning · Xây dựng với Next.js"
+            en="Learn Machine Learning · Built with Next.js"
           />
           <p className="mt-2 text-xs">© 2026 Vũ Văn Thanh · MIT License</p>
         </footer>

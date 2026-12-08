@@ -20,8 +20,8 @@ export default function LearnPage() {
       </h1>
       <p className="mt-3 max-w-2xl text-slate-600 dark:text-slate-400">
         <T
-          vi="Học tuần tự từ trên xuống. Ba cấp độ đầu bám sát tài liệu AIO2025 (Module 1 → Module 3); cấp độ Chuyên sâu được biên soạn từ các khóa Data Science – Machine Learning, Deep Learning – Computer Vision và Essential Math."
-          en="Go from top to bottom. The first three levels follow the AIO2025 materials (Module 1 → Module 3); the Expert level is built from the Data Science – Machine Learning, Deep Learning – Computer Vision and Essential Math courses."
+          vi="Học tuần tự từ trên xuống. Ba cấp độ đầu xây nền tảng lập trình, toán và dự án AI; cấp độ Chuyên sâu đi vào Machine Learning cổ điển, Deep Learning và Computer Vision."
+          en="Go from top to bottom. The first three levels build programming, math and AI-project foundations; the Expert level covers classic Machine Learning, Deep Learning and Computer Vision."
         />
       </p>
       <div className="mt-6 flex items-end gap-6">
@@ -46,7 +46,7 @@ export default function LearnPage() {
                 </span>
                 {lv.extension && (
                   <span className="rounded-full border border-dashed border-slate-300 px-2 py-0.5 text-[11px] text-slate-500 dark:border-slate-700">
-                    <T vi="Mở rộng ngoài tài liệu gốc" en="Beyond the source materials" />
+                    <T vi="Phần mở rộng" en="Extension" />
                   </span>
                 )}
               </div>

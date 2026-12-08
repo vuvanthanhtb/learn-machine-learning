@@ -20,7 +20,7 @@ Lớp tích chập (bài CNN) giải quyết cả hai nhờ **local connectivity
 **Internal covariate shift:** phân phối đầu vào của mỗi lớp liên tục thay đổi khi các lớp trước nó cập nhật trọng số, khiến việc huấn luyện chậm và kém ổn định. **BatchNorm** chuẩn hóa đầu ra của mỗi kênh theo thống kê của mini-batch:
 
 $$
-\hat x = \frac{x - \mu_B}{\sqrt{\sigma_B^2 + \epsilon}}, \qquad y = \gamma \hat x + \beta
+\hat x = \frac{x - \mu_B}{\sqrt{\sigma_B^2 + \epsilon}} \qquad y = \gamma \hat x + \beta
 $$
 
 $\gamma, \beta$ là tham số **học được**, nên mạng vẫn có thể “bỏ chuẩn hóa” nếu điều đó có lợi.

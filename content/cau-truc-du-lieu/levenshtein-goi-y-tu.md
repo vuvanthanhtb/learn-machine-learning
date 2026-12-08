@@ -22,7 +22,7 @@ Ví dụ: `"kitten" → "sitting"` có khoảng cách 3 (k→s, e→i, chèn g).
 Gọi $D[i][j]$ là khoảng cách giữa $i$ ký tự đầu của source và $j$ ký tự đầu của target:
 
 $$
-D[i][0] = i, \qquad D[0][j] = j
+D[i][0] = i \qquad D[0][j] = j
 $$
 
 $$

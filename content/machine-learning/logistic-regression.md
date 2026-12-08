@@ -11,7 +11,7 @@ objectives:
 Muốn dự đoán **xác suất** $P(y = 1 \mid \mathbf{x}) \in (0, 1)$, ta đưa đầu ra tuyến tính qua **sigmoid** (đã gặp ở M01):
 
 $$
-z = \mathbf{w}^\top\mathbf{x} + b, \qquad \hat p = \sigma(z) = \frac{1}{1 + e^{-z}}
+z = \mathbf{w}^\top\mathbf{x} + b \qquad \hat p = \sigma(z) = \frac{1}{1 + e^{-z}}
 $$
 
 Dự đoán lớp 1 khi $\hat p \ge 0.5 \iff z \ge 0$. Tập $\{\mathbf{x} : \mathbf{w}^\top\mathbf{x} + b = 0\}$ là **biên quyết định (decision boundary)** — một đường thẳng (siêu phẳng).
@@ -27,7 +27,7 @@ $$
 Đạo hàm cực kỳ gọn — cùng dạng với hồi quy tuyến tính:
 
 $$
-\frac{\partial L}{\partial \mathbf{w}} = \frac{1}{n}\sum_i (\hat p_i - y_i)\,\mathbf{x}_i, \qquad
+\frac{\partial L}{\partial \mathbf{w}} = \frac{1}{n}\sum_i (\hat p_i - y_i)\,\mathbf{x}_i \qquad
 \frac{\partial L}{\partial b} = \frac{1}{n}\sum_i (\hat p_i - y_i)
 $$
 
@@ -58,7 +58,7 @@ logistic
 Với $K$ lớp, mỗi lớp có vector trọng số riêng; softmax biến $K$ điểm số thành phân phối xác suất:
 
 $$
-P(y = k \mid \mathbf{x}) = \frac{e^{z_k}}{\sum_{j=1}^K e^{z_j}}, \qquad
+P(y = k \mid \mathbf{x}) = \frac{e^{z_k}}{\sum_{j=1}^K e^{z_j}} \qquad
 L = -\frac{1}{n}\sum_i \log P(y = y_i \mid \mathbf{x}_i)
 $$
 
@@ -69,8 +69,8 @@ $$
 **Confusion matrix** và các chỉ số (đã học ở M01):
 
 $$
-\text{Accuracy} = \frac{TP + TN}{TP + TN + FP + FN}, \quad
-\text{Precision} = \frac{TP}{TP + FP}, \quad
+\text{Accuracy} = \frac{TP + TN}{TP + TN + FP + FN} \quad
+\text{Precision} = \frac{TP}{TP + FP} \quad
 \text{Recall} = \frac{TP}{TP + FN}
 $$
 

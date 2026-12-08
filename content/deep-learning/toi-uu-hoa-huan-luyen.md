@@ -67,25 +67,25 @@ Trong PyTorch, mini-batch chính là `DataLoader(batch_size=...)`. Một **epoch
 **Momentum** tích lũy “vận tốc” như một hòn bi lăn xuống dốc. Các dao động ngược chiều triệt tiêu nhau, còn chuyển động cùng chiều được tăng tốc:
 
 $$
-v_t = \beta v_{t-1} + \eta\, g_t, \qquad \theta \leftarrow \theta - v_t \qquad (\beta \approx 0.9)
+v_t = \beta v_{t-1} + \eta\, g_t \qquad \theta \leftarrow \theta - v_t \qquad (\beta \approx 0.9)
 $$
 
 **AdaGrad** cho mỗi tham số một learning rate riêng, chia cho tổng bình phương gradient đã gặp. Tham số hiếm được cập nhật có bước lớn hơn. Nhược điểm: $G_t$ tăng mãi nên learning rate co về 0.
 
 $$
-G_t = G_{t-1} + g_t^2, \qquad \theta \leftarrow \theta - \frac{\eta}{\sqrt{G_t} + \epsilon}\, g_t
+G_t = G_{t-1} + g_t^2 \qquad \theta \leftarrow \theta - \frac{\eta}{\sqrt{G_t} + \epsilon}\, g_t
 $$
 
 **RMSProp** sửa AdaGrad bằng cách dùng **trung bình trượt** thay cho tổng:
 
 $$
-E[g^2]_t = \gamma E[g^2]_{t-1} + (1 - \gamma) g_t^2, \qquad \theta \leftarrow \theta - \frac{\eta}{\sqrt{E[g^2]_t} + \epsilon}\, g_t
+E[g^2]_t = \gamma E[g^2]_{t-1} + (1 - \gamma) g_t^2 \qquad \theta \leftarrow \theta - \frac{\eta}{\sqrt{E[g^2]_t} + \epsilon}\, g_t
 $$
 
 **Adam** = Momentum + RMSProp, kèm hiệu chỉnh độ lệch (bias correction) ở các bước đầu:
 
 $$
-m_t = \beta_1 m_{t-1} + (1-\beta_1) g_t, \quad v_t = \beta_2 v_{t-1} + (1-\beta_2) g_t^2, \quad
+m_t = \beta_1 m_{t-1} + (1-\beta_1) g_t \quad v_t = \beta_2 v_{t-1} + (1-\beta_2) g_t^2 \quad
 \theta \leftarrow \theta - \eta \frac{\hat m_t}{\sqrt{\hat v_t} + \epsilon}
 $$
 

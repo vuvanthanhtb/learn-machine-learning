@@ -70,7 +70,7 @@ $$
 Khi $x_i$ lớn, $e^{x_i}$ tràn số (overflow). Mẹo: trừ đi giá trị lớn nhất — kết quả không đổi nhưng ổn định:
 
 $$
-\text{softmax}(x)_i = \frac{e^{x_i - c}}{\sum_j e^{x_j - c}}, \quad c = \max_j x_j
+\text{softmax}(x)_i = \frac{e^{x_i - c}}{\sum_j e^{x_j - c}} \quad \text{với } c = \max_j x_j
 $$
 
 ```python

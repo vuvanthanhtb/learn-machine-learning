@@ -24,7 +24,7 @@ objectives:
 Với dữ liệu phân tách tuyến tính được, có vô số đường thẳng (siêu phẳng) chia đúng hai lớp. SVM chọn đường có **lề (margin) lớn nhất**, tức đường cách xa điểm gần nhất của mỗi lớp nhất. Đường như vậy tổng quát hóa tốt hơn.
 
 $$
-\text{Siêu phẳng: } \mathbf{w}^\top \mathbf{x} + b = 0, \qquad \text{độ rộng lề} = \frac{2}{\lVert \mathbf{w} \rVert}
+\text{Siêu phẳng: } \mathbf{w}^\top \mathbf{x} + b = 0 \qquad \text{độ rộng lề} = \frac{2}{\lVert \mathbf{w} \rVert}
 $$
 
 - **Support vectors:** các điểm nằm đúng trên biên của lề. Chỉ những điểm này quyết định siêu phẳng; xóa các điểm còn lại thì kết quả không đổi.
@@ -56,6 +56,10 @@ KNN là thuật toán **lười** (lazy learning): không học tham số gì c�
 1. Tính khoảng cách từ điểm mới tới mọi điểm train (Euclidean, Manhattan, cosine — xem M05, M08).
 2. Lấy **K điểm gần nhất**.
 3. Phân loại thì **bỏ phiếu đa số**; hồi quy thì lấy **trung bình** nhãn của K điểm.
+
+```explainer
+knn
+```
 
 ```python
 import numpy as np

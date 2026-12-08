@@ -14,7 +14,7 @@ Vòng lặp `for` duyệt qua từng phần tử của một **iterable** (đố
 for i in range(5):        # 0, 1, 2, 3, 4
     print(i)
 
-for ch in "AI VIETNAM":   # từng ký tự
+for ch in "MACHINE":   # từng ký tự
     print(ch)
 
 fruits = ["apple", "banana", "cherry"]

@@ -70,7 +70,7 @@ Từ lặp lại nhiều lần đóng góp nhiều lần — phù hợp văn b�
 Mỗi đặc trưng là **có (1) / không (0)** chứa từ $w$. Khác Multinomial, Bernoulli **phạt cả việc vắng mặt** của từ:
 
 $$
-P(d \mid c) = \prod_{w \in V} p_{wc}^{x_w} (1 - p_{wc})^{1 - x_w}, \qquad
+P(d \mid c) = \prod_{w \in V} p_{wc}^{x_w} (1 - p_{wc})^{1 - x_w} \qquad
 p_{wc} = \frac{\text{số văn bản lớp } c \text{ chứa } w + \alpha}{\text{số văn bản lớp } c + 2\alpha}
 $$
 

@@ -28,7 +28,7 @@ Ba kiểu học chính:
 
 ## Lộ trình của khóa học
 
-Khóa học đi theo đúng thứ tự của chương trình AIO2025 và mở rộng thêm phần chuyên sâu:
+Khóa học đi theo lộ trình từ cơ bản đến nâng cao và mở rộng thêm phần chuyên sâu:
 
 1. **Cơ bản – Lập trình:** Python, cấu trúc dữ liệu, OOP, Git/Linux/SQL/NoSQL. Đây là “tay nghề” để hiện thực mọi ý tưởng.
 2. **Trung cấp – Toán cho ML:** NumPy & đại số tuyến tính, xác suất & Naive Bayes, thống kê & phân tích dữ liệu.

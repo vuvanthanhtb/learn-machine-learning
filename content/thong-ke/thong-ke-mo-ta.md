@@ -38,7 +38,7 @@ print(compute_median([1, 5, 4, 4, 9, 13]))   # 4.5
 ## Đo độ phân tán
 
 $$
-\text{Var}(X) = \sigma^2 = \frac{1}{n}\sum_{i=1}^n (x_i - \mu)^2, \qquad \sigma = \sqrt{\text{Var}(X)}
+\text{Var}(X) = \sigma^2 = \frac{1}{n}\sum_{i=1}^n (x_i - \mu)^2 \qquad \sigma = \sqrt{\text{Var}(X)}
 $$
 
 ```python

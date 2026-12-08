@@ -50,8 +50,8 @@ Hai sự kiện xung khắc (có xác suất dương) **không bao giờ** độ
 ## Kỳ vọng, phương sai, độ lệch chuẩn
 
 $$
-E[X] = \sum_x x\,p(x) \;\;\Big(\text{liên tục: } \int x f(x)\,dx\Big), \qquad
-\operatorname{Var}(X) = E[X^2] - (E[X])^2, \qquad \sigma = \sqrt{\operatorname{Var}(X)}
+E[X] = \sum_x x\,p(x) \;\;\Big(\text{liên tục: } \int x f(x)\,dx\Big) \qquad
+\operatorname{Var}(X) = E[X^2] - (E[X])^2 \qquad \sigma = \sqrt{\operatorname{Var}(X)}
 $$
 
 Với bảng trên:
@@ -120,7 +120,7 @@ CLT là lý do kiểm định Z/T (bài tiếp theo) dùng được cho nhiều 
 Với hai biến $X, Y$ ta có **phân phối đồng thời** (joint PDF/CDF), và nếu $X, Y$ độc lập thì $f(x, y) = f_X(x) f_Y(y)$. Mức độ liên hệ tuyến tính được đo bằng:
 
 $$
-\operatorname{Cov}(X,Y) = E[XY] - E[X]E[Y], \qquad \rho_{XY} = \frac{\operatorname{Cov}(X,Y)}{\sigma_X\sigma_Y} \in [-1, 1]
+\operatorname{Cov}(X,Y) = E[XY] - E[X]E[Y] \qquad \rho_{XY} = \frac{\operatorname{Cov}(X,Y)}{\sigma_X\sigma_Y} \in [-1, 1]
 $$
 
 > **Độc lập ⇒ không tương quan**, nhưng **không tương quan ⇏ độc lập**. Ví dụ $X \sim U(-1, 1)$ và $Y = X^2$: $\operatorname{Cov}(X,Y) = 0$ dù $Y$ hoàn toàn phụ thuộc vào $X$.

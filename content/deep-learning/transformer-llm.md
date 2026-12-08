@@ -18,7 +18,7 @@ Bag-of-Words (M08) mất thứ tự từ và ngữ cảnh: “bank” trong “r
 Mỗi token “nhìn” mọi token khác và quyết định nên chú ý bao nhiêu. Từ embedding $X$ ta tạo ba ma trận bằng phép chiếu tuyến tính:
 
 $$
-Q = XW_Q,\quad K = XW_K,\quad V = XW_V
+Q = XW_Q \quad K = XW_K \quad V = XW_V
 $$
 
 - **Query** — tôi đang tìm gì? **Key** — tôi chứa gì? **Value** — thông tin tôi đóng góp.
