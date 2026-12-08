@@ -1,4 +1,4 @@
-# learn-machine-learning
+# Learn Machine Learning
 
 Khóa học **Machine Learning từ cơ bản đến nâng cao**, song ngữ Việt – Anh (mặc định tiếng Việt), xây dựng bằng **Next.js**.
 

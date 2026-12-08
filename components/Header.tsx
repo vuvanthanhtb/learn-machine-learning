@@ -23,7 +23,10 @@ export default function Header() {
             ML
           </span>
           <span className="hidden text-lg tracking-tight sm:inline">
-            learn<span className="text-indigo-600 dark:text-indigo-400">-machine-learning</span>
+            Learn{" "}
+            <span className="bg-gradient-to-r from-indigo-600 to-fuchsia-600 bg-clip-text text-transparent dark:from-indigo-400 dark:to-fuchsia-400">
+              Machine Learning
+            </span>
           </span>
         </Link>
         <nav className="flex items-center gap-1 text-sm font-medium">

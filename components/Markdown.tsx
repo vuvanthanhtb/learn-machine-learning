@@ -14,6 +14,7 @@ import Demo from "./Demo";
 import Explainer from "./Explainer";
 import Quiz, { type QuizQuestion } from "./Quiz";
 import { slugify } from "@/lib/slug";
+import { vnMathPlugins } from "@/lib/rehype-vn-math";
 
 function hastText(node: ElementContent | Element): string {
   if (node.type === "text") return node.value;
@@ -92,11 +93,12 @@ const components: Components = {
 };
 
 export default function Markdown({ source }: { source: string }) {
+  const vn = vnMathPlugins();
   return (
     <div className="lesson">
       <ReactMarkdown
         remarkPlugins={[remarkGfm, remarkMath]}
-        rehypePlugins={[[rehypeKatex, { strict: false }], [rehypeHighlight, { plainText: ["demo", "explainer", "quiz", "text", "txt"] }]]}
+        rehypePlugins={[vn.encode, [rehypeKatex, { strict: false }], vn.decode, [rehypeHighlight, { plainText: ["demo", "explainer", "quiz", "text", "txt"] }]]}
         components={components}
       >
         {source}

@@ -4,6 +4,7 @@
  * Licensed under the MIT License. See LICENSE file in the project root.
  */
 import type { Metadata } from "next";
+import { Be_Vietnam_Pro, JetBrains_Mono } from "next/font/google";
 import "katex/dist/katex.min.css";
 import "./globals.css";
 import Header from "@/components/Header";
@@ -18,11 +19,24 @@ export const metadata: Metadata = {
     "Learn Machine Learning: khóa học Machine Learning song ngữ Việt – Anh. Python, cấu trúc dữ liệu, NumPy, xác suất – thống kê, Naive Bayes, Vector Database, RAG, Deep Learning. A bilingual Machine Learning course.",
 };
 
+// Be Vietnam Pro: thiết kế cho tiếng Việt, dấu cân đối. JetBrains Mono: cho code.
+const sans = Be_Vietnam_Pro({
+  subsets: ["latin", "vietnamese"],
+  weight: ["400", "500", "600", "700", "800"],
+  display: "swap",
+  variable: "--font-be-vietnam",
+});
+const mono = JetBrains_Mono({
+  subsets: ["latin", "vietnamese"],
+  display: "swap",
+  variable: "--font-jetbrains",
+});
+
 const bootScript = `try{var t=localStorage.getItem('theme');if(t==='dark'||(!t&&matchMedia('(prefers-color-scheme: dark)').matches))document.documentElement.classList.add('dark');var l=localStorage.getItem('lang');if(l==='en'){document.documentElement.dataset.lang='en';document.documentElement.lang='en'}}catch(e){}`;
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
-    <html lang="vi" data-lang="vi" data-scroll-behavior="smooth" suppressHydrationWarning>
+    <html lang="vi" data-lang="vi" data-scroll-behavior="smooth" className={`${sans.variable} ${mono.variable}`} suppressHydrationWarning>
       <head>
         <script dangerouslySetInnerHTML={{ __html: bootScript }} />
       </head>

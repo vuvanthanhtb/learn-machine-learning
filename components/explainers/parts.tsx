@@ -19,7 +19,7 @@ export function Txt({ x, y, children, size = 13, color = C.text, anchor = "start
   mono?: boolean;
 }) {
   return (
-    <text x={x} y={y} fontSize={size} fill={color} textAnchor={anchor} fontWeight={weight} opacity={opacity} fontFamily={mono ? "ui-monospace, monospace" : undefined}>
+    <text x={x} y={y} fontSize={size} fill={color} textAnchor={anchor} fontWeight={weight} opacity={opacity} style={mono ? { fontFamily: "var(--font-mono)" } : undefined}>
       {children}
     </text>
   );
